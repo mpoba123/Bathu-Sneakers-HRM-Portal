@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Bathu Sneakers | Learning & Growth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box;}
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f5f7fb; }
+        .navbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(67,97,238,0.1); display: flex; justify-content: center; gap: 0.8rem; padding: 1rem; flex-wrap: wrap; position: sticky; top:0; z-index:100; }
+        .navbar a { text-decoration: none; padding: 0.6rem 1.3rem; font-weight: 600; border-radius: 50px; color: #2d3a5e; transition: all 0.3s; }
+        .navbar a i { margin-right: 8px; }
+        .navbar a:hover, .navbar a.active { background: linear-gradient(135deg, #4361ee, #3a0ca3); color: white; }
+        .container { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; }
+        .training-header { background: linear-gradient(135deg, #ffffff, #f0f4ff); border-radius: 2rem; padding: 2.5rem; margin-bottom: 2.5rem; text-align: center; }
+        .training-header h2 { font-size:2.5rem; background: linear-gradient(135deg,#1e2a5e,#4361ee); -webkit-background-clip:text; background-clip:text; color:transparent; }
+        .video-card { background: white; border-radius: 1.8rem; padding: 1.8rem; margin-bottom: 2.5rem; border: 1px solid #eef2ff; }
+        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; border-radius: 1rem; overflow: hidden; margin-top: 1rem; }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 1rem; }
+        .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 1.8rem; margin: 2rem 0; }
+        .course-card { background: white; border-radius: 1.5rem; padding: 1.8rem; border: 1px solid #eef2ff; transition: all 0.3s; }
+        .course-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px -12px rgba(67,97,238,0.1); }
+        .course-card i { font-size: 2rem; color: #4361ee; margin-bottom: 1rem; }
+        .btn-course { background: linear-gradient(135deg, #4361ee, #3a0ca3); color: white; border: none; padding: 0.6rem 1.5rem; border-radius: 50px; font-weight: 600; cursor: pointer; margin-top: 1rem; transition: 0.3s; }
+        .btn-course:hover { transform: scale(0.98); }
+        footer { background: linear-gradient(135deg, #0f172a, #1a2c3e); color: #a0b3d9; text-align: center; padding: 2rem; margin-top: 3rem; border-top-left-radius: 2rem; border-top-right-radius: 2rem; }
+    </style>
+</head>
+<body>
+<div class="navbar">
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="culture.html"><i class="fas fa-heart"></i> Culture</a>
+    <a href="careers.html"><i class="fas fa-briefcase"></i> Careers</a>
+    <a href="benefits.html"><i class="fas fa-crown"></i> Benefits</a>
+    <a href="training.html" class="active"><i class="fas fa-graduation-cap"></i> Growth</a>
+</div>
+<div class="container">
+    <div class="training-header">
+        <h2>📚 Learn without limits</h2>
+        <p>ϵ3,000 annual learning budget + mentorship programs + leadership tracks</p>
+    </div>
+    
+    <div class="video-card">
+        <h3><i class="fas fa-play-circle" style="color:#4361ee;"></i> Featured: Leadership Essentials 2026</h3>
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/jfKfPfyJRdk" title="Leadership Training" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <p style="margin-top: 1rem;">🎯 Watch this session on modern leadership, emotional intelligence, and team motivation.</p>
+    </div>
+
+    <h3 style="font-size:1.5rem; margin: 2rem 0 1rem;"><i class="fas fa-calendar-alt"></i> Upcoming programs</h3>
+    <div class="courses-grid">
+        <div class="course-card"><i class="fas fa-chart-line"></i><h3>Data-Driven HR Analytics</h3><p>March 28, 2026 · Virtual live</p><button class="btn-course" onclick="alert('Enrolled! Check email for details')">Enroll now →</button></div>
+        <div class="course-card"><i class="fas fa-users"></i><h3>Inclusive Leadership Summit</h3><p>April 10-12, 2026 · Hybrid</p><button class="btn-course" onclick="alert('Registration confirmed')">Save your spot</button></div>
+        <div class="course-card"><i class="fas fa-brain"></i><h3>Coaching Skills for Managers</h3><p>Self-paced · Certification included</p><button class="btn-course" onclick="alert('Course started! Access LMS')">Start learning</button></div>
+    </div>
+</div>
+<footer><i class="fas fa-graduation-cap"></i> Grow with us — Bathu Sneakers Learning Hub</footer>
+</body>
+</html>
